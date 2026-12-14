@@ -18,26 +18,25 @@ public class BodyMassIndex {
         System.out.print("Enter your height: ");
         double myHeightInMeters = myScanner.nextDouble();
 
-         double BMI = myWeightInKg / (myHeightInMeters * myHeightInMeters);
-         System.out.printf("Your calculated BMI is: %.2f kg/m^2\n", BMI);
+        double BMI = myWeightInKg / (myHeightInMeters * myHeightInMeters);
+        System.out.printf("Your calculated BMI is: %.2f kg/m^2\n", BMI);
          
-         if (BMI < 18.5) {
-         System.out.println("Category: Underweight");
-         }
+        if (BMI < 18.5) {
+            System.out.println("Category: Underweight");
+        }
 
-         if (BMI >= 18.5 && BMI < 25.0) {
-         System.out.println("Category: Normal weight");
-         }
+        if (BMI >= 18.5 && BMI < 25.0) {
+            System.out.println("Category: Normal weight");
+        }
 
-         if (BMI >= 25.0 && BMI < 30.0) {
-         System.out.println("Category: Overweight");
-         }
+        if (BMI >= 25.0 && BMI < 30.0) {
+            System.out.println("Category: Overweight");
+        }
 
-         if (BMI >= 30.0) {
-         System.out.println("Category: Obese");
-         }
+        if (BMI >= 30.0) {
+            System.out.println("Category: Obese");
+        }
 
-         
         myScanner.close();
- }
+     }
 }
