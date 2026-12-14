@@ -1,5 +1,5 @@
  public class Rocket {
-  public static void main(String[] args) {
+   public static void main(String[] args) {
    System.out.println("+- - - - - - - - - - - - - - - - - - - - - - - - - - +");
    System.out.println("|               MISSION CONTROL CANVAS               |");
    System.out.println("+- - - - - - - - - - - - - - - - - - - - - - - - - - +");
