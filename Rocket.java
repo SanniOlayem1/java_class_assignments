@@ -23,9 +23,7 @@
    System.out.println("|= = = = = = = = = = | = = = = = | = = = = = = = = = |");
    System.out.println("| LAUNCH PAD: 01-A         STATUS:   \"THRUST REACHED\"|          ");
    System.out.println("+- - - - - - - - - - - - - - - - - - - - - - - - - - +");
-
-  
-
- }  
+    
+   }  
  
 }
