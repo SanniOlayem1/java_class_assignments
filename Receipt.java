@@ -70,6 +70,6 @@ public class Receipt {
 
 
      myScanner.close();
- }
+    }
 }
 
